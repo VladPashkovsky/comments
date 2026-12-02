@@ -13,7 +13,7 @@ export const aboutRus: React.ReactNode = (
       <li>Настроен CI/CD через GitHub Actions, с дальнейшим развертыанием в Docker на Linux сервере.</li>
     </ul>
     <br/>
-    <p style={{ textAlign: 'center' }}>Вход - name: admin, password: 123456789 либо зарегистрируйтесь в качестве нового пользователя.</p>
+    <p style={{ textAlign: 'center' }}>name: admin, password: 123456789 либо зарегистрируйтесь в качестве нового пользователя.</p>
   </>
 )
 
@@ -31,6 +31,6 @@ export const aboutEng: React.ReactNode = (
       <li>Created a CI/CD Pipeline with Docker and GitHub Actions.</li>
     </ul>
     <br/>
-    <p style={{ textAlign: 'center' }}>Login - name: admin, password: 123456789 or register as a new user.</p>
+    <p style={{ textAlign: 'center' }}>name: admin, password: 123456789 or register as a new user.</p>
   </>
 )
